@@ -1,3 +1,14 @@
+> **Multi-Language Successor / 多语言协作迁移公告**
+>
+> Starting from v0.7.0, ongoing English proofreading and multi-language localization (Traditional Chinese, Japanese, Italian, Spanish, Russian, Vietnamese, Portuguese, Korean, etc.) have expanded into our open-source multi-language hub:
+>
+> - **GitHub Repository**: <https://github.com/DodgeHo/pal4-multilang-localization>
+> - **Crowdin Translation Portal**: <https://crowdin.com/project/pal4-multi-lang>
+>
+> 自 v0.7.0 起，本项目的英语校对及多语言协作（繁中、日、意、西、俄、越、葡、韩等）已扩展至开源多语言真源仓库与 Crowdin 平台，欢迎共同参与贡献。
+
+---
+
 # PAL4 English Mod
 
 <p align="center">
